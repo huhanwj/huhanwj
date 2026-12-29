@@ -11,8 +11,8 @@
 - 📫 How to reach me: hanhu@link.cuhk.edu.hk or huhanwj@gmail.com
 - ⚡ Fun facts: 
     * Enthusiast on second-handed PC hardware
-    * Fan of Sakamichi Groups (Nogizaka46 & Sakurazaka46)
-    * My avatar is a moe-ified Elaina from 魔女の旅々
+    * Fan of ~Sakamichi Groups (Nogizaka46 & Sakurazaka46)~ BanG Dream!
+    * My avatar is LOCK from RAISE A SUILEN.
    
 <aa>
 <!---
